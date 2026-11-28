@@ -1,0 +1,10 @@
+friends=["apple","kiwi",4,False,8.9]
+print(len(friends[0]))
+friends.append("Japan")
+print(friends)
+friends.reverse()
+print(friends)
+friends.insert(3,"good")
+print(friends)
+friends.remove(8.9)
+print(friends)
