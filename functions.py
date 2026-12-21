@@ -1,8 +1,4 @@
-#function definition
-def calculatemean (a,b):
-    mean=(a*b)/(a+b)
-    print(mean)
-x=int(input("enter first number"))
-y=int(input("enter second number"))
-#function call
-calculatemean(x,y)
+def mean(a,b):
+    avg=(a+b)/(2)
+    return avg
+print(int(mean(8,69)))

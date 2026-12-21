@@ -1,0 +1,6 @@
+# formula c=5*(f-32)/9
+f=int(input("enter temp in f"))
+def ftoc(n):
+    c=5*(n-32)/9
+    return c
+print(round(ftoc(f),2))
